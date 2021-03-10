@@ -1,4 +1,3 @@
-
 ## VFD notes
 IV-22 VFDs are hand-made and therefore, each tube differs in shape quite a bit. There are two ways to go about this. You can either align the tubes by glass which results in completely misaligned digits (see here https://www.thingiverse.com/thing:3392024) or by the inner digits (highly recommended). You can see this on the image below. Digits are aligned but the glass shells are all over the place, most apparent on the first digit.
 
