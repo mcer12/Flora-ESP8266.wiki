@@ -10,7 +10,7 @@
 ## Soldering headers
 I suggest to hold the two pcbs together with headers attached (applying some force), solder two pins at the ends of each header. Then you can solder the rest of the pins. Doing thi makes sure that the two pcbs will fit together perfectly.
 
-After the headers are soldered on, you can detach the top deck and go ahead with soldering the VFDs. I suggest to solder VFDs after this because the top deck can nicely stand on the header pins, supporting your soldering efforts :)
+After the headers are soldered on, you can detach the top deck and go ahead with soldering the VFDs. I suggest to solder VFDs after this because the top deck can nicely stand on the header pins, supporting your soldering efforts :) WS2812 leds can be reflown beforehand or you can solder them afterwards.
 
 ![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_headers.jpg)  
 
