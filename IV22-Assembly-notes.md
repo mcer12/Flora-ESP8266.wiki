@@ -1,11 +1,17 @@
 ## General notes
 - Assembly should be pretty straight forward, use images in Images below as a guide. Pay attention to components orientation, there are dots on silkscreen to help with that. High-resolution images are attached in the Images folder.
-- Double and triple check that USB connector and headers are placed at the correct side of the pcb! Fixing this is a nightmare.
 - See schematic for some detailed notes regarding setting voltages etc.
+- Double and triple check that USB connector and headers are placed at the correct side of the pcb! Fixing this is a nightmare.
 
 ![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_bottom.jpg)  
 
 ![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_top.jpg)  
+
+## Soldering headers
+I suggest to hold the two pcbs together with headers attached (applying some force), solder two pins at the ends of each header. Then you can solder the rest of the pins. Doing thi makes sure that the two pcbs will fit together perfectly.
+
+![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_headers.jpg)  
+
 
 ## VFD notes
 IV-22 VFDs are hand-made and therefore, each tube differs in shape quite a bit. There are two ways to go about this. You can either align the tubes by glass which results in completely misaligned digits (see here https://www.thingiverse.com/thing:3392024) or by the inner digits (highly recommended). You can see this on the image below. Digits are aligned but the glass shells are all over the place, most apparent on the first digit.
@@ -24,3 +30,8 @@ You can wiggle the VFDs around to slightly change their positions and height and
 ## Enclosure
 See thingiverse link below for notes regarding printing the enclosure:
 https://www.thingiverse.com/thing:4744087
+
+### Suggested order
+1. Solder the SMD components
+2. Solder the headers and USB connector
+3. Solder the VFDs
