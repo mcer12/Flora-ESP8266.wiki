@@ -3,12 +3,17 @@
 - See schematic for some detailed notes regarding setting voltages etc.
 - Double and triple check that USB connector and headers are placed at the correct side of the pcb! Fixing this is a nightmare.
 
+### Suggested order
+1. Solder the SMD components
+2. Solder the headers and USB connector
+3. Solder the VFDs
+
 ![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_bottom.jpg)  
 
 ![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_top.jpg)  
 
 ## Soldering headers
-I suggest to hold the two pcbs together with headers attached (applying some force), solder two pins at the ends of each header. Then you can solder the rest of the pins. Doing thi makes sure that the two pcbs will fit together perfectly.
+I suggest to hold the two pcbs together with headers attached (applying some force), solder two pins at the ends of each header. Then you can solder the rest of the pins. Doing this makes sure that the two pcbs will fit together perfectly.
 
 After the headers are soldered on, you can detach the top deck and go ahead with soldering the VFDs. I suggest to solder VFDs after this because the top deck can nicely stand on the header pins, supporting your soldering efforts :) WS2812 leds can be reflown beforehand or you can solder them afterwards.
 
@@ -32,8 +37,3 @@ You can wiggle the VFDs around to slightly change their positions and height and
 ## Enclosure
 See thingiverse link below for notes regarding printing the enclosure:
 https://www.thingiverse.com/thing:4744087
-
-### Suggested order
-1. Solder the SMD components
-2. Solder the headers and USB connector
-3. Solder the VFDs
