@@ -16,8 +16,8 @@ The legs are often covered with oxidation which causes bad connection to the soc
 
 ![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/clock.jpg)  
 
-## Soldering the VFD sockets
-First place the sockets on the legs and then place all nixies in the sockets, solder bottom-most socket from the top and play with the digits alignment until you're satisfied with it. Take your time, you won't be able to change this after it's soldered :) Then solder the remaining sockets. 
+## Soldering the VFD socket pins
+First attach the pins to the legs and then place all nixies in the sockets, solder bottom-most socket from the top and play with the digits alignment until you're satisfied with it. Take your time, you won't be able to change this after it's all soldered :) Then solder the remaining sockets. 
 
 You can wiggle the VFDs around to slightly change their positions and height and you can bend the legs to rotate them a bit if they aren't aligned just right.
 
