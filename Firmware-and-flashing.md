@@ -1,0 +1,18 @@
+## Firmware
+### Required libraries
+https://github.com/khoih-prog/ESP8266TimerInterrupt  
+https://github.com/PaulStoffregen/Time  
+https://github.com/JChristensen/Timezone  
+NeoPixelBus (available in libraries manager)  
+ArduinoJson (available in libraries manager)  
+Modified SPI library (attached in the Libraries folder, copy the library to your Arduino libraries folder)
+
+### Select your clock
+On line #25, uncomment the clock version you want to use.
+
+## Flashing
+Since Flora is made for rapid development and has CH340 onboard, it's as easy as with nodemcu or D1 mini. Select correct port and use settings below (just use reset method: DTR aka nodemcu):
+
+![alt text](https://raw.githubusercontent.com/mcer12/Hugo-ESP8266/master/Images/ide_settings_2.6.3.png)
+
+
