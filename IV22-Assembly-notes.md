@@ -1,6 +1,11 @@
 ## General notes
-- Assembly should be pretty straight forward, use images in Images directory as a guide.
-- See schematic for some detailed notes, setting voltages etc.
+- Assembly should be pretty straight forward, use images in Images below as a guide. Pay attention to components orientation, there are dots on silkscreen to help with that.
+- Double and triple check that USB connector and headers are placed at the correct side of the pcb! Fixing this is a nightmare.
+- See schematic for some detailed notes regarding setting voltages etc.
+
+![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_bottom.jpg)  
+
+![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/pcb_top.jpg)  
 
 ## VFD notes
 IV-22 VFDs are hand-made and therefore, each tube differs in shape quite a bit. There are two ways to go about this. You can either align the tubes by glass which results in completely misaligned digits (see here https://www.thingiverse.com/thing:3392024) or by the inner digits (highly recommended). You can see this on the image below. Digits are aligned but the glass shells are all over the place, most apparent on the first digit.
@@ -15,3 +20,7 @@ The legs are often covered with oxidation which causes bad connection to the soc
 First place the sockets on the legs and then place all nixies in the sockets, solder bottom-most socket from the top and play with the digits alignment until you're satisfied with it. Take your time, you won't be able to change this after it's soldered :) Then solder the remaining sockets. 
 
 You can wiggle the VFDs around to slightly change their positions and height and you can bend the legs to rotate them a bit if they aren't aligned just right.
+
+## Enclosure
+See thingiverse link below for notes regarding printing the enclosure:
+https://www.thingiverse.com/thing:4744087
