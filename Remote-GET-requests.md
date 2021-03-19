@@ -8,7 +8,7 @@ The clock can be controlled remotely using GET requests. You can use those in yo
 | Brightness | bri | 0 => Low, 1 => Medium, 2 => High |
 | Colon | colon | 0 => OFF, 1 => Always ON, 2 => ON/OFF every second |
 | Crossfade animation | fade | 0 => OFF, 30 => Slow, 20 => Medium, 30 => Fast |
-| Night mode | nmode | 0 => OFF, 1 => ON |
+| Night mode (Low brightness between 22:00 and 2:00) | nmode | 0 => Enabled, 1 => Disabled |
 
 All other fields are available as well but it's not very useful to set them remotely.
 
