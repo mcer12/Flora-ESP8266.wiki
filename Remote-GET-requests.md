@@ -1,0 +1,17 @@
+The clock can be controlled remotely using GET requests. You can use those in your smart home app or remote control.
+
+
+### Some settings that might come handy:
+
+| Setting | Request | Values |
+| ------------- | ------------- | ------------- |
+| Brightness | bri | 0 => Low, 1 => Medium, 2 => High |
+| Colon | colon | 0 => OFF, 1 => Always ON, 2 => ON/OFF every second |
+| Crossfade animation | fade | 0 => OFF, 30 => Slow, 20 => Medium, 30 => Fast |
+| Night mode | nmode | 0 => OFF, 1 => ON |
+
+All other fields are available as well but it's not very useful to set them remotely.
+
+### Example:
+192.168.0.11/?bri=0  
+192.168.0.11/?bri=0&colon=0
