@@ -10,7 +10,7 @@ The clock can be controlled remotely using GET requests. You can use those in yo
 | Crossfade animation | fade | 0 => OFF, 30 => Slow, 20 => Medium, 30 => Fast |
 | Night mode (Low brightness between 22:00 and 2:00) | nmode | 0 => Enabled, 1 => Disabled |
 
-All other fields are available as well but it's not very useful to set them remotely.
+Don't use other than suggested values as it can cause crashes or other random issues! All other fields are available as well but it's not very useful to set them remotely. 
 
 ### Example:
 192.168.0.11/?bri=0  
