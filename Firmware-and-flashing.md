@@ -8,7 +8,7 @@ ArduinoJson (available in libraries manager)
 Modified SPI library - attached in the Libraries folder, copy this library to your Arduino libraries folder. Please note that if you don't copy the modified library, the sketch will still compile fine but it won't work correctly and cause crashes.
 
 ### Select your clock
-On line #25, uncomment the clock version you want to use.
+On line #25 of the sketch, uncomment the clock version you want to use. If you designed your own pcb, you will probably have to remap the segments to correct shift register pins (line #93 - #124).
 
 ## Flashing
 Since Flora is made for rapid development and has CH340 onboard, it's as easy as with nodemcu or D1 mini. Select correct port and use settings below (just use reset method: DTR aka nodemcu):
