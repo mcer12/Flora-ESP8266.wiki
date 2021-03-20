@@ -15,4 +15,6 @@ Since Flora is made for rapid development and has CH340 onboard, it's as easy as
 
 ![alt text](https://raw.githubusercontent.com/mcer12/Hugo-ESP8266/master/Images/ide_settings_2.6.3.png)
 
+If you experience timeouts, use 115200 baud rate.
+
 
