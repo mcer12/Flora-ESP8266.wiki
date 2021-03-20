@@ -5,7 +5,7 @@ https://github.com/PaulStoffregen/Time
 https://github.com/JChristensen/Timezone  
 NeoPixelBus (available in libraries manager)  
 ArduinoJson (available in libraries manager)  
-Modified SPI library (attached in the Libraries folder, copy the library to your Arduino libraries folder)
+Modified SPI library - attached in the Libraries folder, copy this library to your Arduino libraries folder. Please note that if you don't copy the modified library, the sketch will still compile fine but it won't work correctly and cause crashes.
 
 ### Select your clock
 On line #25, uncomment the clock version you want to use.
