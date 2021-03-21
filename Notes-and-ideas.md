@@ -1,4 +1,5 @@
 ### Some ideas and considerations that came up after the design was done
 - Fuse should be placed before ESD protection. There's very little chance (by the nature of it) for the ESD protection to fail short but it's a design flaw nonetheless. IV-12 version has this change already implemented.
-- Large value tantalum / electrolytic capacitor would be a good addition for the boost converter to cover the peak current spikes caused by the PWM and help with transcient response. Replacing 3x 10uF with 2x 22uF capacitor is also a good option.
+- Large value tantalum / electrolytic capacitor would be a good addition for the boost converter to cover the peak current spikes caused by the PWM and help with transcient response. Replacing 3x 10uF with 2x 22uF capacitor is also a good option.  
+EDIT: This is mostly compensated with pwm phase shift
 - Even though 150hz refresh rate is more than enough, replacing ESP8266 with ESP32 would allow for even faster refresh rate and higher pwm resolution. Overall using SPI inside ISR function is not a particularly great idea but it works and doesn't suffer from flicker caused by wifi. That said, such refresh rate with pwm dimming is not possible with software Ticker.
