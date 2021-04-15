@@ -3,3 +3,7 @@
 - Large value tantalum / electrolytic capacitor would be a good addition for the boost converter to cover the peak current spikes caused by the PWM and help with transcient response. Replacing 3x 10uF with 2x 22uF capacitor is also a good option.  
 EDIT: This is mostly compensated with pwm phase shift
 - Even though 150hz refresh rate is more than enough, replacing ESP8266 with ESP32 would allow for even faster refresh rate and higher pwm resolution. Overall using SPI inside ISR function is not a particularly great idea but it works and doesn't suffer from flicker caused by wifi. That said, such refresh rate with pwm dimming is not possible with software Ticker.
+- implement soft start to smoothen inrush current.
+
+### IV-6 clock
+- I would design it next time as a single-side design so everything would be reflown instead of havin to hand-solder the componetns at the bottom. The pcb would  have to be larger but the design overall will be thinner which will make up for it.
