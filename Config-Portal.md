@@ -5,3 +5,5 @@ You can access Flora on your local network simply by entering it's IP address. Y
 
 ### B) Access point
 If Flora can't connect to your wifi or the wifi credentials are not set, it will fall into Config mode for 5 minutes. See https://github.com/mcer12/Flora-ESP8266/wiki/First-run for more. If it reaches the timeout, Flora will fall into Failed mode with red light on. To start config portal again, simply disconnect and reconnect power.
+
+![alt text](https://raw.githubusercontent.com/mcer12/Flora-ESP8266/main/Images/screenshot.png)  
