@@ -8,6 +8,7 @@ The clock can be controlled remotely using GET requests. You can use those in yo
 
 | Setting | Request | Values |
 | ------------- | ------------- | ------------- |
+| Toggle clock ON/OFF | on | 1 => ON, 0 => OFF |
 | Brightness | bri | 0 => Low, 1 => Medium, 2 => High |
 | Colon | colon | 0 => OFF, 1 => Always ON, 2 => ON/OFF every second |
 | Crossfade animation | fade | 0 => OFF, 30 => Slow, 20 => Medium, 30 => Fast |
