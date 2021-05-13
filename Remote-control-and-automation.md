@@ -1,3 +1,5 @@
+Currently as of version 4.3, you can use GET requests of diyHue for automation. For two-way sync, use diyHue.
+
 ## GET requests
 
 The clock can be controlled remotely using GET requests. You can use those in your smart home app or remote control.
