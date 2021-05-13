@@ -22,7 +22,7 @@ Don't use other than suggested values as it can cause crashes or other random is
 
 ## diyHue
 The clock is compatible with diyHue including brightness setting.  
-NOTE: Controlling the clock via diyHue doesn't save values so after reboot or power cycle, it will revert back to config portal values.
+NOTE: Controlling the clock via diyHue doesn't save values so after reboot or power cycle, it will revert back to config portal values.  
 NOTE: Night mode overrides diyHue settings, so if you set high brightness but night mode is active, it will be ignored.
 
 ## Status check
