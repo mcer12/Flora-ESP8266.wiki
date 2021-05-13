@@ -19,5 +19,10 @@ Don't use other than suggested values as it can cause crashes or other random is
 192.168.0.11/?bri=0  
 192.168.0.11/?bri=0&colon=0
 
-## diyHue (fw 4.3)
+## diyHue
 The clock is compatible with diyHue including brightness setting. Please note that controlling the clock via diyHue doesn't save the values so after reboot or power cycle, it will revert back to config portal values.
+
+## Status check
+Get current ON/OFF state and brightness via diyHue
+#### Address (use your clock's IP):
+192.168.0.11/get
