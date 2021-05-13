@@ -1,7 +1,8 @@
+## GET requests
+
 The clock can be controlled remotely using GET requests. You can use those in your smart home app or remote control.
 
-
-### Some settings that might come handy:
+#### Some settings that might come handy:
 
 | Setting | Request | Values |
 | ------------- | ------------- | ------------- |
@@ -12,6 +13,9 @@ The clock can be controlled remotely using GET requests. You can use those in yo
 
 Don't use other than suggested values as it can cause crashes or other random issues! All other fields are available as well but it's not very useful to set them remotely. 
 
-### Example:
+#### Example:
 192.168.0.11/?bri=0  
 192.168.0.11/?bri=0&colon=0
+
+## diyHue (fw 4.3)
+The clock is compatible with diyHue including brightness setting. Please note that controlling the clock via diyHue doesn't save the values so after reboot or power cycle, it will revert back to config portal values.
