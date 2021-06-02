@@ -14,7 +14,7 @@ The clock can be controlled remotely using GET requests. You can use those in yo
 | Crossfade animation | fade | 0 => OFF, 30 => Slow, 20 => Medium, 30 => Fast |
 | Night mode (Low brightness between 22:00 and 2:00) | nmode | 0 => Enabled, 1 => Disabled |
 
-Don't use other than suggested values as it can cause crashes or other random issues! All other fields are available as well but it's not very useful to set them remotely. 
+All other config portal options are available as well but it's not very useful to set them remotely. And, since they're not tested, setting them up via GET request can cause unexpected behavior.
 
 #### Example:
 192.168.0.11/?bri=0  
@@ -25,7 +25,7 @@ The clock is compatible with diyHue including brightness setting.
 NOTE: Controlling the clock via diyHue doesn't save values so after reboot or power cycle, it will revert back to config portal values.  
 NOTE: Night mode overrides diyHue settings, so if you set high brightness but night mode is active, it will be ignored.
 
-## Status check
+## Get current clock status
 Get current ON/OFF state and brightness via diyHue
 #### Address (use your clock's IP):
 192.168.0.11/get
