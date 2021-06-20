@@ -17,4 +17,6 @@ Since Flora is made for rapid development and has CH340 onboard, it's as easy as
 
 If you experience timeouts, use 115200 baud rate.
 
+**IMPORTANT**: If you want your clock to be compatible with OTA updates, make sure to always use 1M + 64k SPIFFS when flashing via USB no matter what flash size your ESP has. Choosing larger memory and later flashing via OTA will still work but you will loose your saved configuration.
+
 
