@@ -7,6 +7,9 @@
 - implement soft start to smoothen inrush current.
 - Using smaller (SSOP-18) TD62783AFNG / TBD62783AFNG can allow for even smaller form factor.
 
-### Design ideas: IV-6 clock
+### IV-6 clock
 - I would design it next time as a single-side design so everything would be reflown instead of havin to hand-solder the componetns at the bottom. The pcb would  have to be larger but the design overall will be thinner which will make up for it. Using SSOP-18 version of the VFD driver makes alot of sense here.
 - Use larger booster inductor, good option is the one used on IV-12 clock
+
+### IV-12 clock
+- Despite the datasheet mentioning filament voltage to be DC, the digits are large enough to justify AC filament voltage. This can be done easily by adding TSC428 / MAX628 to the circuit and switching it via GPIO.
