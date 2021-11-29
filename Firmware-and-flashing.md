@@ -1,4 +1,8 @@
 ## Firmware
+
+### Arduino IDE version
+Use the latest Arduino IDE + ESP8266 board manager 2.7.4 (**3.XX is not supported as of yet**)
+
 ### Required libraries
 https://github.com/khoih-prog/ESP8266TimerInterrupt  
 https://github.com/PaulStoffregen/Time  
