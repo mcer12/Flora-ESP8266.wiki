@@ -1,5 +1,5 @@
 ## General notes
-- Assembly should be pretty straight forward, use images in Images below as a guide. Pay attention to components orientation, there are dots on silkscreen to help with that. High-resolution images are attached in the Images folder.
+- Assembly should be pretty straight forward, use figures below as a guide. Pay attention to components orientation, there are dots on silkscreen to help with that. High-resolution images are attached in the Images folder.
 - See schematic for some detailed notes regarding setting voltages etc.
 - Double and triple check that USB connector and headers are placed at the correct side of the pcb! Fixing this is a nightmare.
 
